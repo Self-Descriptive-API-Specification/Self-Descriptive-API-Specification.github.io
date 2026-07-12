@@ -1,4 +1,4 @@
-# Self-Describing API Specification via HTTP OPTIONS Method (Revised v1.0)
+# Self-Describing API Specification via HTTP OPTIONS Method
 
 **Version**: 1.0.0  
 **Status**: Draft  
