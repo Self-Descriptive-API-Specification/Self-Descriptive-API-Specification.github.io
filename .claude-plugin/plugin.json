@@ -1,0 +1,22 @@
+{
+  "name": "self-describing-api",
+  "description": "Skills for building and consuming Self-Describing APIs using OPTIONS + X-API-Help. Includes writing-api-help (server-side) and using-api-help (client-side).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Self-Descriptive API Specification",
+    "email": "contact@self-descriptive-api.dev"
+  },
+  "homepage": "https://self-descriptive-api-specification.github.io",
+  "repository": "https://github.com/Self-Descriptive-API-Specification/Self-Descriptive-API-Specification.github.io",
+  "license": "MIT",
+  "keywords": [
+    "api",
+    "self-describing",
+    "options",
+    "x-api-help",
+    "ai-agent",
+    "rest",
+    "metadata"
+  ],
+  "skills": "./skills/"
+}

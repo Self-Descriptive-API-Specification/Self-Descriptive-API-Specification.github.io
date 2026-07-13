@@ -1,0 +1,42 @@
+{
+  "name": "self-describing-api",
+  "displayName": "Self-Describing API",
+  "description": "Skills for building and consuming Self-Describing APIs using OPTIONS + X-API-Help. Helps AI agents add API self-description to servers or discover and integrate with self-describing APIs from the client side.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Self-Descriptive API Specification",
+    "email": "contact@self-descriptive-api.dev",
+    "url": "https://github.com/Self-Descriptive-API-Specification"
+  },
+  "homepage": "https://self-descriptive-api-specification.github.io",
+  "repository": "https://github.com/Self-Descriptive-API-Specification/Self-Descriptive-API-Specification.github.io",
+  "license": "MIT",
+  "keywords": [
+    "api",
+    "self-describing",
+    "options",
+    "x-api-help",
+    "ai-agent",
+    "rest",
+    "metadata",
+    "discovery"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Self-Describing API",
+    "shortDescription": "Build and consume self-describing REST APIs via OPTIONS + X-API-Help",
+    "longDescription": "Use this plugin to add self-describing metadata to your API server (writing-api-help) or to discover and integrate with self-describing APIs from your client project (using-api-help). Based on the Self-Describing API Specification v1.0.0.",
+    "developerName": "Self-Descriptive API Specification",
+    "category": "API Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Add self-describing API metadata to my server project.",
+      "Connect my project to a self-describing API."
+    ],
+    "websiteURL": "https://self-descriptive-api-specification.github.io"
+  }
+}
